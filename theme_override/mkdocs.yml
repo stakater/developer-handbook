@@ -50,3 +50,6 @@ nav:
   - Kubernetes:
       - kubernetes/requests-limits.md
       - kubernetes/storage.md
+  - Decisions:
+      - adr/README.md
+      - adr/ADR-001-one-catalog-for-stakater-operators.md
